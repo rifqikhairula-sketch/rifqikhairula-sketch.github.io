@@ -1,0 +1,21 @@
+# Rifqi Khairul Anam
+
+> Indonesian philosopher, sociologist, and lecturer at Institut Ahmad Dahlan Probolinggo. Author of Sociology of Ereignis and works on Martin Heidegger and philosophy of technology.
+
+## Core Identity & Identifiers
+- Official Website: https://rifqikhairula-sketch.github.io/
+- Wikidata: https://www.wikidata.org/wiki/Q142841892
+- Google Knowledge Graph ID: /g/11xdhx9w5_
+- ORCID: https://orcid.org/0000-0003-4475-3242
+- Scopus Author ID: 60581896600
+- SINTA ID: 6806449
+- Google Scholar: https://scholar.google.com/citations?user=xDThCXIAAAAJ
+
+## Primary Research & Conceptual Framework
+- [Sociology of Ereignis](https://rifqikhairula-sketch.github.io/sociology-of-ereignis.html): An ontological foundation for sociology rooted in lived facticity, appropriating Heideggerian concepts (*Ereignis*, *Eigen*, *Aletheia*, *Gestell*, hermeneutics of facticity, formal indication) toward prophetic social science.
+
+## Key Publications
+- *Sociology of Ereignis* (Eliva Press, 2026, ISBN 9789999347181)
+- *Sociology of Ereignis: A New Ontological Foundation for Prophetic Social Science*, Jurnal Sosiologi Reflektif, Vol. 20, No. 1 (2025), DOI: 10.14421/k30v0343
+- *Filsafat Teknologi Martin Heidegger: Membongkar Gestell, Menemukan Ereignis* (Elmarkazi, 2025, ISBN 9786233317351)
+- *Buku Ajar Pengantar Filsafat* (Graflit Anagraf Indonesia, 2026, ISBN 9786347411136)
